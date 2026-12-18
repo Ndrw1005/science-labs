@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 196" fill="none">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#1b475f"/><stop offset="1" stop-color="#0d2237"/></radialGradient>
+ <linearGradient id="glass"><stop stop-color="#9ef5fc"/><stop offset=".3" stop-color="#3b9bb3" stop-opacity=".5"/><stop offset=".7" stop-color="#27728c" stop-opacity=".4"/><stop offset="1" stop-color="#9ce7ff"/></linearGradient>
+ <linearGradient id="wax"><stop stop-color="#ae642a"/><stop offset=".35" stop-color="#ffe6ad"/><stop offset="1" stop-color="#d08138"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffdd77" stop-opacity=".8"/><stop offset="1" stop-color="#ffa338" stop-opacity="0"/></radialGradient>
+ <pattern id="graph" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H22" stroke="#77bdce" opacity=".19"/><circle r="1.6" fill="#90c8d9" opacity=".45"/></pattern>
+ <g id="candle"><circle cy="-38" r="24" fill="url(#glow)"/><path d="M-6 0v-27H6V0" fill="url(#wax)"/><ellipse cy="-27" rx="6" ry="2" fill="#ffe6b0"/><path d="M0-27v-7" stroke="#8f5b27" stroke-width="2"/><path d="M0-48Q11-32 0-31Q-9-32 0-48" fill="#ffc358"/><path d="M0-44Q5-33 0-33Q-6-34 0-44" fill="#fff6d6"/></g>
+</defs>
+<path d="M0 0h540v196H0z" fill="url(#bg)"/><path d="M0 0h540v196H0z" fill="url(#graph)"/>
+<path d="M0 98H540" stroke="#a6bdce" stroke-dasharray="7 6"/>
+<path d="M253 98Q253 53 270 24Q287 51 287 98Q287 142 270 172Q253 142 253 98Z" fill="url(#glass)" stroke="#a7fafa" stroke-width="2"/>
+<path d="M260 90Q260 60 269 36" stroke="#e8ffff" stroke-width="2" stroke-linecap="round"/>
+<g fill="#102539" stroke="#b4dfea" stroke-width="1.7">
+<circle cx="126" cy="98" r="3.2"/><circle cx="198" cy="98" r="3.2"/><circle cx="342" cy="98" r="3.2"/><circle cx="414" cy="98" r="3.2"/></g>
+<g stroke-width="1.8"><path d="M54 50H270L489 196" stroke="#ffbe65"/><path d="M54 50 540 158" stroke="#64e8e1"/><path d="M54 50 270 122H540" stroke="#c3a7ff"/></g>
+<path d="m182 50-10-5v10Z" fill="#ffbe65"/><path d="m236 90-10-6-2 9Z" fill="#64e8e1"/><path d="m446 122-10-5v10Z" fill="#c3a7ff"/>
+<path d="M54 98v60m216-4v12m-245 1h490" stroke="#7794a3" stroke-width="3"/>
+<path d="M40 167h28l-6-10H46ZM251 167h38l-7-10h-24Z" fill="#b5c6cd"/>
+<use href="#candle" transform="translate(54 98)"/><use href="#candle" transform="translate(378 98) scale(-.5)"/>
+</svg>
